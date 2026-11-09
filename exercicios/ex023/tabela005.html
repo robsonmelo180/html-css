@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tabela</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 10px;
+        }
+
+        table {
+            width: 500px;
+            border-collapse: collapse;
+        }
+
+        caption {
+            padding: 10px;
+        }
+
+        td,th {
+            border: 1px solid black;
+            padding: 5px;
+        }
+
+        th {
+            text-align: center;
+        }
+
+        .cprof {
+            background-color: red;
+        }
+    </style>
+
+</head>
+<body>
+    <h1>Exercicio de Tabela</h1>
+    <table>
+        <colgroup>
+            <col class="cnome">
+            <col class="csexo">
+            <col class="cidade">
+            <col class="cprof">
+        </colgroup>
+        <caption>Cadrasto</caption>
+
+        <thead>
+            <tr>
+                <th scope="col">Nome</th>
+                <th scope="col">Sexo</th>
+                <th scope="col">Idade</th>
+                <th scope="col">Profissão</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Ana Maria</td>
+                <td>F</td>
+                <td>25</td>
+                <td>Jornalista</td>
+            </tr>
+
+            <tr>
+                <td>Gustavo</td>
+                <td>M</td>
+                <td>28</td>
+                <td>Professor</td>
+            </tr>
+
+            <tr>
+                <td>Ray</td>
+                <td>M</td>
+                <td>18</td>
+                <td>Entregador</td>
+            </tr>
+
+            <tr>
+                <td>Robson</td>
+                <td>M</td>
+                <td>25</td>
+                <td>Entregador</td>
+            </tr>
+
+            <tr>
+                <td>Sofia</td>
+                <td>F</td>
+                <td>22</td>
+                <td>Advogada</td>
+            </tr>
+
+            <tr>
+                <td>Lucas</td>
+                <td>M</td>
+                <td>27</td>
+                <td>Mecânico</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
